@@ -30,11 +30,11 @@ A simple Python-based smart attendance system that uses a webcam and OpenCV face
 <img width="1280" height="832" alt="abhishek" src="https://github.com/user-attachments/assets/4206eca1-94b9-4dcc-ac72-c8cdea666cba" />
 
 
-### Attendance Already Marked
+### Real-time Face Detection
 <img width="1280" height="832" alt="screenshot" src="https://github.com/user-attachments/assets/9ac25212-fbf7-49e3-a706-e2ee66a0250a" />
 
 
-### Real-time Face Detection
+### Attendance Already Marked
 <img width="1140" height="139" alt="output" src="https://github.com/user-attachments/assets/c310a345-6816-4f81-aa6c-f7af9539d986" />
 
 
