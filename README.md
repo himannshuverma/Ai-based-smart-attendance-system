@@ -23,3 +23,14 @@ A simple Python-based smart attendance system that uses a webcam and OpenCV face
 - A working webcam is required.
 - The system stores face samples in the `data/` folder.
 - Attendance logs are written to `attendance.csv`.
+
+## 📸 Screenshots
+
+### Face Recognition & Attendance Detection
+![Face Recognition](images/face-recognition.jpg)
+
+### Attendance Already Marked
+![Attendance Already Marked](images/attendance-status.png)
+
+### Real-time Face Detection
+![Real-time Detection](images/realtime-detection.jpg)
